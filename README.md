@@ -9,10 +9,7 @@
 [![Engine](https://shields.io)](https://github.io)
 [![Kotlin](https://shields.io)](https://android.com)
 
-[📥 **Download Latest APK (v1.0.3)**](https://github.com/invxder12/Cesium1/releases/tag/v1.0.3) 
-
-🌐 Language: **English** | [Русский](README.ru.md)
-
+[📥 **Download Latest APK (v1.0.3)**](https://github.com/invxder12/Cesium1/releases/tag/v1.0.4) 
 
 ---
 
@@ -30,8 +27,8 @@
 
 ## 📥 Installation
 
-1. Go to [**GitHub Releases**](https://github.com/invxder12/Cesium1/releases/tag/v1.0.3).
-2. Download **`Cesium-v1.0.3.apk`** 
+1. Go to [**GitHub Releases**](https://github.com/invxder12/Cesium1/releases/tag/v1.0.4).
+2. Download **`Cesium-v1.0.4.apk`** 
 3. Open the APK file on your Android device (**Android 8.0 or higher**) and allow installation from unknown sources if prompted.
 
 ---
