@@ -9,7 +9,7 @@
 [![Engine](https://shields.io)](https://github.io)
 [![Kotlin](https://shields.io)](https://android.com)
 
-[📥 **Download Latest APK (v1.0.3)**](https://github.com/invxder12/Cesium1/releases/tag/v1.0.4) 
+[📥 **Download Latest APK (v1.0.4)**](https://github.com/invxder12/Cesium1/releases/tag/v1.0.4) 
 
 ---
 
